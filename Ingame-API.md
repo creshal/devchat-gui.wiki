@@ -15,10 +15,10 @@ Outgoing messages must be written to logfile 07642. Each message is in a single 
 The client uses textfile id 7641, which should be reloaded regularly to sync with new texts.
 Status messages will be stored in page id 7641. tid 0 will store the own user name, 1 the own user level. 2 will hold connection status information:
 
-*  = Disconnected. Text input should be disabled, a warning may be displayed.
-*  = Connected. Everything OK.
-*  = Silenced. Text input must be disabled. A warning should be displayed.
-*  = Kicked. A warning must be displayed. The player ship may be destroyed on kick.
+* 0 = Disconnected. Text input should be disabled, a warning may be displayed.
+* 1 = Connected. Everything OK.
+* 2 = Silenced. Text input must be disabled. A warning should be displayed.
+* 3 = Kicked. A warning must be displayed. The player ship may be destroyed on kick.
 
 tid 3 holds the highest used message tid. The client should not attempt reading if this value is lower than 0.
 
