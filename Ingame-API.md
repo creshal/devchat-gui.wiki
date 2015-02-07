@@ -26,7 +26,7 @@ tid 4 holds the number of users online.
 
 tid 5 holds the time of the last update.
 
-Messages will be stored in page id 7642, starting with tid 0, continuously incremented. The format is near to the original protocol:
+Messages will be stored in page id 7642, starting with tid 0, continuously incremented. The format is near to the [[original protocol|Server-API#message--and-userlist]]:
 
 `a=String;;u=(0|1)(1|3|5|6|7|9)(0|1|3|5|6|7|9);;t=String;;i=int;;m=String`
 
