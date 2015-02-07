@@ -1,1 +1,3 @@
-Welcome to the devchat-gui wiki!
+[[Server → dcgui API|Server-API]]
+
+[[dcgui → Ingame Client API|Ingame-API]]
